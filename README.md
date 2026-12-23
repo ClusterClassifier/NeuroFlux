@@ -85,17 +85,18 @@ The archived run package contains the exact per-run worker source, configuration
 ## Repository map
 
 ```text
-.
-├── README.md                 Project entry point
-├── CITATION.cff              Citation metadata
-├── pyproject.toml            Python package metadata
-├── configs/                  Task and experiment presets
-├── docs/                     Methods, metrics, protocol, results, paper plan
-├── legacy_original/          Preserved source snapshot
-├── scripts/                  Smoke, run, ablation, aggregation, figure helpers
-├── src/neurone/              Maintained Python package
-├── tests/                    Fast implementation checks
-└── run_all.py                Matrix runner
+NeuroFlux/                 # Project source and resources
+├── checkpoints/           # Saved model states
+├── dashboard/             # Interactive monitoring interface
+├── docs/                  # Project guides and reference
+├── results/               # Experiment outputs
+├── scripts/               # Workflow automation utilities
+│── CITATION.cff           # Metadata for citing project
+│── CODE_OF_CONDUCT.md     # Community behavior guidelines
+│── LICENSE                # Software usage and distribution terms
+│── pyproject.toml         # Python project and build configuration
+│── README.md              # Project overview and setup
+└── requirements.txt       # Python dependencies for installation
 ```
 
 ## Scope and interpretation
